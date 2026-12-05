@@ -191,6 +191,7 @@ Created by [Charles Teh](https://x.com/charlestehio), founder of Awesome AI Tool
 - [ThreeNative Studio](https://threenative.com/studio/) - Chat with an AI agent to build a 3D Three.js game, with a live playable preview and TypeScript source export; free trial, no card.
 
 ## SEO/Marketing Tools 
+- [Akii SEO & AI Search Optimizer](https://github.com/akii-technologies-ltd/akii-seo-ai-search-optimizer) - MIT-licensed Claude Code plugin for technical SEO audits, internal links, content planning, and Schema.org JSON-LD.
 - [AltTextGeneratorAI](https://alttextgeneratorai.com/) - Enhance image SEO with AI
 - [Pipeyield](https://github.com/Pipeyield/pipeyield-review) - Pipeyield is an AI Google Ads analyst that works inside Claude. It reviews your Google Ads search terms and shows the spend on searches it suggests excluding.
 - [NotFair](https://github.com/nowork-studio/NotFair) - Open-source Claude Code skills for SEO, Google Ads, and Meta Ads, connecting live data via Google Ads MCP, Meta Ads MCP, Google Search Console MCP, and Google Analytics (GA4) MCP
